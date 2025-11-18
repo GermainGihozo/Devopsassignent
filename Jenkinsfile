@@ -12,20 +12,21 @@ pipeline {
         stage('Build') {
             steps {
                 echo "Building project..."
-                sh 'ls -la'   // Windows: bat "dir"
+                bat 'dir'   // Windows equivalent of 'ls -la'
             }
         }
 
         stage('Test') {
             steps {
                 echo "Running tests..."
-                sh 'echo Running tests here'
+                bat 'echo Running tests here'
             }
         }
 
         stage('Deploy') {
             steps {
                 echo "Deploying..."
+                bat 'echo Deployment step'
             }
         }
     }
